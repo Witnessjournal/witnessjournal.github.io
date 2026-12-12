@@ -2,7 +2,7 @@ library(httr2)
 
 wj_tokens <- function(tokens_file = "winddoc_tokens.R") {
   if (file.exists(tokens_file)) {
-    source("winddoc_tokens.R")
+    source(tokens_file)
   } else {
     tokens <- list(token = Sys.getenv("WJ_TOKEN"),
                    token_app = Sys.getenv("WJ_TOKEN_APP"))
@@ -25,6 +25,7 @@ wj_paged_associates <- function(tokens, page=1, url = "https://app.winddoc.com/v
     ) |>
     req_perform() |>
     resp_body_json()
+  if (isTRUE(soci$error)) stop("WindDoc API: ", soci$message)  # never memoise a failed call
   return(soci)
 }
 

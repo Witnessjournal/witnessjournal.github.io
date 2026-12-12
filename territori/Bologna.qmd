@@ -16,8 +16,10 @@ params:
 #| warning: false
 library(tidyverse)
 source("../wj_utils.R")
+```
 
-soci <- wj_data(wj_tokens()) %>% wj_soci(province_file = "../data/province.txt") %>% 
+```{r}
+soci <- wj_data(wj_tokens("../winddoc_tokens.R")) %>% wj_soci(province_file = "../data/province.txt") %>% 
   filter(provincia == params["provincia"] & !deve_rinnovare)
 
 N <- soci %>% 

@@ -2,7 +2,7 @@
 .Rhistory
 .Rproj.user
 /.quarto/
-/cache
+cache/
 /_site
 
 *.csv
@@ -10,6 +10,7 @@
 *.xls*
 *_files
 *tokens.R
-*.old 
+*.old
 
 /.quarto/
+**/*.quarto_ipynb
