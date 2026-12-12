@@ -21,81 +21,53 @@
     "text": "Storico\nLa pagina Storico presenta un’evoluzione storica dell’associazione, a partire dall’Aprile 2025."
   },
   {
-    "objectID": "direttivo.html",
-    "href": "direttivo.html",
-    "title": " Il Consiglio Direttivo",
+    "objectID": "territori/Bologna.html",
+    "href": "territori/Bologna.html",
+    "title": " Il Gruppo WJ di Bologna",
     "section": "",
-    "text": "Avviso\n\n\n\nQuesta pagina è in costruzione!\n\n\nIl Consiglio direttivo (CD) dell’Associazione Witness Journal APS è attualmente composto da 9 membri, eletti dall’assemblea dei soci del 30 Aprile 2025 per il triennio 2025-2028.\nIl CD si riunisce periodicamente, tipicamente il primo lunedì del mese, per discutere e prendere decisioni sulle questioni relative all’associazione.\nLe riunioni sono aperte a tutti i soci, che possono partecipare e contribuire alle discussioni, previa richiesta di partecipazione come uditori. La richiesta va indirizzata a direttivo at witnessjournal dot com almeno 48 ore prima della riunione.\n\n\n\n\n\n\nNotaAttenzione!\n\n\n\nL’indirizzo direttivo at witnessjournal dot com accetta esclusivamente email provenienti da indirizzi @witnessjournal.com.\n\n\n\nComponenti\nIl Consiglio direttivo è composto da:\n\nGiulio Di Meo\n\n Presidente |  e-mail (giulio.dimeo at witnessjournal dot com) |  @giuliodimeo \n\nRuvianese DOCG (CE), sono un fotografo impegnato da più di dieci anni nell’ambito del reportage e della didattica. Organizzo incontri e workshop di reportage e di street photography, in Italia e all’estero, e laboratori per bambini, adolescenti, immigrati e disabili per promuovere la fotografia come strumento di espressione e integrazione. Fotografo freelance, collaboro con diverse associazioni e ONG, in particolar modo con l’Arci.\n\n\n\n\n\nPaolo Bosetti\n\n Vicepresidente |  e-mail |  @p4010 \n\nTrentino di Trento. Sono docente universitario e fotografo per passione. Sono tra i fondatori del gruppo territoriale WJ di Trento.\n\n\n\n\n\nLorenzo Perone\n\n Tesoriere |  e-mail (lorenzo.perone at witnessjournal dot com) |  @lorenzo_perone \n\nSono appassionato di fotografia fin dall’adolescenza, per molti anni di ritratto e poi, folgorato sulla via di Damasco da Giulio Di Meo, mi sono appassionato ai reportage e alla fotografia sociale. Sono incuriosito ed attratto da ogni nuova tecnologia che intercetto e, qualche volta, riesco anche a farci qualcosa di utile.\n\n\n\n\n\nIlaria De Marinis\n\n Segretaria |  e-mail (ilaria.demarinis at witnessjournal dot com) |  @sparkling77 \n\nSono nata a Roma e vivo a Bologna da Ottobre 2021. Dopo aver iniziato con una timida compatta regalata da mia sorella dopo il suo viaggio a Tokyo, mi sono avvicinata sempre di più a questo splendido mondo. Sono fortemente attratta dai reportage fotografici e dalla espressività visiva delle emozioni e delle situazioni umane.\n\n\n\n\n\nLidia Addesa\n\n Consigliere |  e-mail (lidia.addesa at witnessjournal dot com) \n\n\n\n\n\n\nMatilde Castagna\n\n Consigliere |  e-mail (matilde.castagna at witnessjournal dot com) |  @matiblu \n\nSono nata a Lecco e la mia passione per l’immagine è cresciuta durante i lunghi viaggi a fianco di mio padre nel cuore profondo dell’Africa e a cavallo delle infinite steppe asiatiche. Mi occupo di fotografia e video, sono free-lance e collaboro a diversi progetti di documentazione fotografica e cultura del territorio.\n\n\n\n\n\nErika Cresti\n\n Consigliere |  e-mail (erika.cresti at witnessjournal dot com) \n\nPratese di nascita, ma fiorentina d’adozione. Appassionata di fotografia e curiosa di natura, cerco di approfondire questo interesse mediante la partecipazione a corsi, workshop di street photography e reportage e con l’immancabile, quanto essenziale, “scrittura con la luce”! Affascinata dal mondo di WJ, cerco di dare il mio contributo in questa nuova e bella avventura associativa con la voglia di crescere e imparare a raccontare storie attraverso le immagini.\n\n\n\n\n\nStefano Pontiggia\n\n Consigliere |  e-mail (stefano.pontiggia at witnessjournal dot com) |  @stpontiggia \n\nNato e cresciuto in Brianza, sono un antropologo con una passione di lunga data per la fotografia. Ho sperimentato la camera scura in vari formati, seguito percorsi di formazione ed esposto un piccolo lavoro all’IMP Festival di Padova nel 2024. Considero la fotografia uno strumento per condurre ricerca e conoscere i miei posti di vista e cerco di unirla alla scrittura per un racconto più profondo della realtà.\n\n\n\n\n\nSarah Taranto\n\n Consigliere |  e-mail (sarah.taranto at witnessjournal dot com) |  @sarah.taranto"
+    "text": "soci &lt;- wj_data(wj_tokens(\"../winddoc_tokens.R\")) %&gt;% wj_soci(province_file = \"../data/province.txt\") %&gt;% \n  filter(provincia == params[\"provincia\"] & !deve_rinnovare)\n\nRows: 110 Columns: 3\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \"\\t\"\nchr (3): SIGLA, PROVINCIA, REGIONE\n\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.\nPage: 1/34 - 10 associates\n\nPage: 2/34 - 10 associates\n\nPage: 3/34 - 10 associates\n\nPage: 4/34 - 10 associates\n\nPage: 5/34 - 10 associates\n\nPage: 6/34 - 10 associates\n\nPage: 7/34 - 10 associates\n\nPage: 8/34 - 10 associates\n\nPage: 9/34 - 10 associates\n\nPage: 10/34 - 10 associates\n\nPage: 11/34 - 10 associates\n\nPage: 12/34 - 10 associates\n\nPage: 13/34 - 10 associates\n\nPage: 14/34 - 10 associates\n\nPage: 15/34 - 10 associates\n\nPage: 16/34 - 10 associates\n\nPage: 17/34 - 10 associates\n\nPage: 18/34 - 10 associates\n\nPage: 19/34 - 10 associates\n\nPage: 20/34 - 10 associates\n\nPage: 21/34 - 10 associates\n\nPage: 22/34 - 10 associates\n\nPage: 23/34 - 10 associates\n\nPage: 24/34 - 10 associates\n\nPage: 25/34 - 10 associates\n\nPage: 26/34 - 10 associates\n\nPage: 27/34 - 10 associates\n\nPage: 28/34 - 10 associates\n\nPage: 29/34 - 10 associates\n\nPage: 30/34 - 10 associates\n\nPage: 31/34 - 10 associates\n\nPage: 32/34 - 10 associates\n\nPage: 33/34 - 10 associates\n\nPage: 34/34 - 7 associates\n\nN &lt;- soci %&gt;% \n  group_by(Provincia = provincia, genere) %&gt;% \n  summarise(\n    Numero = n(),\n    .groups = \"keep\"\n  ) %&gt;% \n  ungroup() %&gt;% \n  select(-Provincia) %&gt;% \n  pull(Numero, name=genere)\n\nNT &lt;- sum(N)\n\n\n\n\n\n\n\nBologina Life (M. Mengoli)\n\n\n\n\n\n\n\nBolognina Life (C. Cantù)\n\n\n\n\n\n\n\nBolognina Life (L. Perone)\n\n\n\n\n\n\n\nBolognina Life (F. Mariani)\n\n\n\n\n\n\n Informazioni\n\n\n\n\n\n\nNota\n\n\n\nQuesta pagina è in costruzione\n\n\n\n\n Membri attivi\nIl gruppo è composto da 61 socie e soci, di cui 35 donne e 26 uomini. L’età media è di 54 anni.\n\n\n Contatti\n\nReferente: Lorenzo Perone (email (lorenzo.perone at witnessjournal dot com))\nInstagram: @witnessjournal"
   },
   {
     "objectID": "situazione_soci.html",
     "href": "situazione_soci.html",
     "title": " Situazione Soci",
     "section": "",
-    "text": "I dati qui riportati sono stati estratti il 2026-11-06\nIl libro soci attualmente contiene 333 elementi"
+    "text": "I dati qui riportati sono stati estratti il 2026-12-12\nIl libro soci attualmente contiene 337 elementi"
   },
   {
     "objectID": "situazione_soci.html#sorgente-dati",
     "href": "situazione_soci.html#sorgente-dati",
     "title": " Situazione Soci",
     "section": "",
-    "text": "I dati qui riportati sono stati estratti il 2026-11-06\nIl libro soci attualmente contiene 333 elementi"
+    "text": "I dati qui riportati sono stati estratti il 2026-12-12\nIl libro soci attualmente contiene 337 elementi"
   },
   {
     "objectID": "situazione_soci.html#posizione-associativa",
     "href": "situazione_soci.html#posizione-associativa",
     "title": " Situazione Soci",
     "section": "Posizione associativa",
-    "text": "Posizione associativa\nRisultano iscritti 333 soci con le seguenti posizioni associative:\n\n\n\n\n\nStato\nNumero\n\n\n\n\nIn regola\n197\n\n\nDeve rinnovare\n136\n\n\n\n\n\n\nSu 333 soci, 325 sono in Italia\nA livello nazionale, i soci sono distribuiti in 66 province, di cui:\n\n\n\n\n\n\nProvincia\nM\nF\nNA\nTotale\n\n\n\n\nBO\n36\n51\nNA\n87\n\n\nTN\n21\n15\nNA\n36\n\n\nMI\n15\n17\nNA\n32\n\n\nPR\n10\n12\nNA\n22\n\n\nRM\n7\n7\nNA\n14\n\n\nLO\n6\n3\nNA\n9\n\n\nFI\n6\n2\nNA\n8\n\n\nGE\n6\n2\nNA\n8\n\n\nFE\n6\n1\nNA\n7\n\n\nUD\n2\n5\nNA\n7\n\n\n\n\n\nLe provice con il maggior numero di quote non rinnovate ad oggi sono:\n\n\n\n\n\nprovincia\nSoci\nSoci in regola\nSoci da rinnovare\n\n\n\n\nBO\n87\n60\n27\n\n\nMI\n32\n15\n17\n\n\nRM\n14\n4\n10\n\n\nTN\n36\n29\n7\n\n\nLO\n9\n4\n5\n\n\nGE\n8\n4\n4\n\n\nPR\n22\n18\n4\n\n\nUD\n7\n3\n4\n\n\nCA\n3\n0\n3\n\n\nCT\n3\n0\n3"
+    "text": "Posizione associativa\nRisultano iscritti 337 soci con le seguenti posizioni associative:\n\n\n\n\n\nStato\nNumero\n\n\n\n\nIn regola\n204\n\n\nDeve rinnovare\n133\n\n\n\n\n\n\nSu 337 soci, 331 sono in Italia\nA livello nazionale, i soci sono distribuiti in 67 province, di cui:\n\n\n\n\n\n\nProvincia\nM\nF\nNA\nTotale\n\n\n\n\nBO\n36\n52\nNA\n88\n\n\nTN\n21\n15\nNA\n36\n\n\nMI\n15\n17\nNA\n32\n\n\nPR\n10\n12\nNA\n22\n\n\nRM\n7\n7\nNA\n14\n\n\nLO\n6\n3\nNA\n9\n\n\nFE\n7\n1\nNA\n8\n\n\nFI\n6\n2\nNA\n8\n\n\nGE\n6\n2\nNA\n8\n\n\nUD\n2\n5\nNA\n7\n\n\nVE\n4\n2\nNA\n6\n\n\n\n\n\nLe provice con il maggior numero di quote non rinnovate ad oggi sono:\n\n\n\n\n\nprovincia\nSoci\nSoci in regola\nSoci da rinnovare\n\n\n\n\nBO\n88\n61\n27\n\n\nMI\n32\n15\n17\n\n\nRM\n14\n4\n10\n\n\nTN\n36\n29\n7\n\n\nGE\n8\n4\n4\n\n\nLO\n9\n5\n4\n\n\nPR\n22\n18\n4\n\n\nUD\n7\n3\n4\n\n\nCA\n3\n0\n3\n\n\nCT\n3\n0\n3"
   },
   {
     "objectID": "situazione_soci.html#distribuzione-di-età",
     "href": "situazione_soci.html#distribuzione-di-età",
     "title": " Situazione Soci",
     "section": "Distribuzione di età",
-    "text": "Distribuzione di età\nL’ètà dei soci è così distribuita:\n\n\n\n\n\n\n\n\n\n\n\n\nDistribuzione per quantili di età\n\n\nQuantile\nEtà\n\n\n\n\n0%\n12\n\n\n25%\n41\n\n\n50%\n53\n\n\n75%\n63\n\n\n100%\n92"
+    "text": "Distribuzione di età\nL’ètà dei soci è così distribuita:\n\n\n\n\n\n\n\n\n\n\n\n\nDistribuzione per quantili di età\n\n\nQuantile\nEtà\n\n\n\n\n0%\n12.00\n\n\n25%\n41.75\n\n\n50%\n53.00\n\n\n75%\n63.00\n\n\n100%\n92.00"
   },
   {
     "objectID": "situazione_soci.html#distribuzione-per-genere",
     "href": "situazione_soci.html#distribuzione-per-genere",
     "title": " Situazione Soci",
     "section": "Distribuzione per genere",
-    "text": "Distribuzione per genere\nQueste tabelle riportano la distribuzione per genere ed età, e la prevalenza di genere per ciascuna provincia.\n\n\n\n\n\nDistribuzione per genere ed età\n\n\nGenere\nNum.\nEtà\nmin-max\n\n\n\n\nFemmina\n158\n49.9\n12-81\n\n\nMaschio\n174\n53.7\n20-92\n\n\nNA\n1\n68.0\n68-68\n\n\n\n\n\n\n\n\n\n\n\nPrevalenza di genere su base geografica\n\n\nPrevalenza\nNumero province\n\n\n\n\nFemmine\n32\n\n\nMaschi\n34"
+    "text": "Distribuzione per genere\nQueste tabelle riportano la distribuzione per genere ed età, e la prevalenza di genere per ciascuna provincia.\n\n\n\n\n\nDistribuzione per genere ed età\n\n\nGenere\nNum.\nEtà\nmin-max\n\n\n\n\nFemmina\n158\n50.0\n12-81\n\n\nMaschio\n178\n53.8\n20-92\n\n\nNA\n1\n68.0\n68-68\n\n\n\n\n\n\n\n\n\n\n\nPrevalenza di genere su base geografica\n\n\nPrevalenza\nNumero province\n\n\n\n\nFemmine\n31\n\n\nMaschi\n36"
   },
   {
-    "objectID": "territori/Bologna.html",
-    "href": "territori/Bologna.html",
-    "title": " Il Gruppo WJ di Bologna",
+    "objectID": "direttivo.html",
+    "href": "direttivo.html",
+    "title": " Il Consiglio Direttivo",
     "section": "",
-    "text": "Bologina Life (M. Mengoli)\n\n\n\n\n\n\n\nBolognina Life (C. Cantù)\n\n\n\n\n\n\n\nBolognina Life (L. Perone)\n\n\n\n\n\n\n\nBolognina Life (F. Mariani)\n\n\n\n\n\n\n Informazioni\n\n\n\n\n\n\nNota\n\n\n\nQuesta pagina è in costruzione\n\n\n\n\n Membri attivi\nIl gruppo è composto da 48 socie e soci, di cui 26 donne e 22 uomini. L’età media è di 56 anni.\n\n\n Contatti\n\nReferente: Lorenzo Perone (email (lorenzo.perone at witnessjournal dot com))\nInstagram: @witnessjournal"
-  },
-  {
-    "objectID": "territori/Trento.html",
-    "href": "territori/Trento.html",
-    "title": " Il Gruppo WJ di Trento",
-    "section": "",
-    "text": "Giornata contro la transfobia (M. Morelli)\n\n\n\n\n\n\n\nCarnevale Egettsman (A. La Gumina)\n\n\n\n\n\n\n\n8 Marzo: Sciopero transfemminista (P. Bosetti)\n\n\n\n\n\n\n\nVita in Malga (G. Pantò)\n\n\n\n\n\n\n Informazioni\nIl Gruppo WJ di Trento si è formato nella primavera del 2021. Il gruppo si riunisce ogni secondo mercoledì del mese per coordinare le attività.\nI membri del gruppo sono attivi in:\n\nformazione: organizzazione di corsi e serate a tema\nprogetti collettivi: organizzano e seguono progetti di documentazione fotografica di temi legati al territorio trentino. Questi progetti terminano generalmente con una mostra fotografica (vedi il sito per dettagli).\n\n\n\n Membri attivi\nIl gruppo è composto da 23 socie e soci, di cui 8 donne e 15 uomini. L’età media è di 45 anni.\n\n\n Contatti\n\nReferente: Paolo Bosetti (email (paolo.bosetti at witnessjournal dot com))\nSito web: wjtrento.smugmug.com\nInstagram: @wjtrento"
-  },
-  {
-    "objectID": "storico.html",
-    "href": "storico.html",
-    "title": " Storico",
-    "section": "",
-    "text": "I dati qui riportati sono stati estratti il 2026-11-06\nI dati classificati per settimane di calendario\nIl libro soci attualmente contiene 333 elementi"
-  },
-  {
-    "objectID": "storico.html#sorgente-dati",
-    "href": "storico.html#sorgente-dati",
-    "title": " Storico",
-    "section": "",
-    "text": "I dati qui riportati sono stati estratti il 2026-11-06\nI dati classificati per settimane di calendario\nIl libro soci attualmente contiene 333 elementi"
-  },
-  {
-    "objectID": "storico.html#crescita-storica-dei-soci",
-    "href": "storico.html#crescita-storica-dei-soci",
-    "title": " Storico",
-    "section": "Crescita storica dei soci",
-    "text": "Crescita storica dei soci\nQuesto grafico riporta la crescita storica dei soci afferenti complessivi e afferenti ai gruppi territoriali più numerosi (con più di sei soci).\n\n\n\n\n\n\n\n\n\nPer quanto riguarda la crescita effettiva, cioè depurata dei soci non che non hanno ancora rinnovato la quota associativa, il grafico è il seguente:"
+    "text": "Avviso\n\n\n\nQuesta pagina è in costruzione!\n\n\nIl Consiglio direttivo (CD) dell’Associazione Witness Journal APS è attualmente composto da 9 membri, eletti dall’assemblea dei soci del 30 Aprile 2025 per il triennio 2025-2028.\nIl CD si riunisce periodicamente, tipicamente il primo lunedì del mese, per discutere e prendere decisioni sulle questioni relative all’associazione.\nLe riunioni sono aperte a tutti i soci, che possono partecipare e contribuire alle discussioni, previa richiesta di partecipazione come uditori. La richiesta va indirizzata a direttivo at witnessjournal dot com almeno 48 ore prima della riunione.\n\n\n\n\n\n\nNotaAttenzione!\n\n\n\nL’indirizzo direttivo at witnessjournal dot com accetta esclusivamente email provenienti da indirizzi @witnessjournal.com.\n\n\n\nComponenti\nIl Consiglio direttivo è composto da:\n\nGiulio Di Meo\n\n Presidente |  e-mail (giulio.dimeo at witnessjournal dot com) |  @giuliodimeo \n\nRuvianese DOCG (CE), sono un fotografo impegnato da più di dieci anni nell’ambito del reportage e della didattica. Organizzo incontri e workshop di reportage e di street photography, in Italia e all’estero, e laboratori per bambini, adolescenti, immigrati e disabili per promuovere la fotografia come strumento di espressione e integrazione. Fotografo freelance, collaboro con diverse associazioni e ONG, in particolar modo con l’Arci.\n\n\n\n\n\nPaolo Bosetti\n\n Vicepresidente |  e-mail |  @p4010 \n\nTrentino di Trento. Sono docente universitario e fotografo per passione. Sono tra i fondatori del gruppo territoriale WJ di Trento.\n\n\n\n\n\nLorenzo Perone\n\n Tesoriere |  e-mail (lorenzo.perone at witnessjournal dot com) |  @lorenzo_perone \n\nSono appassionato di fotografia fin dall’adolescenza, per molti anni di ritratto e poi, folgorato sulla via di Damasco da Giulio Di Meo, mi sono appassionato ai reportage e alla fotografia sociale. Sono incuriosito ed attratto da ogni nuova tecnologia che intercetto e, qualche volta, riesco anche a farci qualcosa di utile.\n\n\n\n\n\nIlaria De Marinis\n\n Segretaria |  e-mail (ilaria.demarinis at witnessjournal dot com) |  @sparkling77 \n\nSono nata a Roma e vivo a Bologna da Ottobre 2021. Dopo aver iniziato con una timida compatta regalata da mia sorella dopo il suo viaggio a Tokyo, mi sono avvicinata sempre di più a questo splendido mondo. Sono fortemente attratta dai reportage fotografici e dalla espressività visiva delle emozioni e delle situazioni umane.\n\n\n\n\n\nLidia Addesa\n\n Consigliere |  e-mail (lidia.addesa at witnessjournal dot com) \n\n\n\n\n\n\nMatilde Castagna\n\n Consigliere |  e-mail (matilde.castagna at witnessjournal dot com) |  @matiblu \n\nSono nata a Lecco e la mia passione per l’immagine è cresciuta durante i lunghi viaggi a fianco di mio padre nel cuore profondo dell’Africa e a cavallo delle infinite steppe asiatiche. Mi occupo di fotografia e video, sono free-lance e collaboro a diversi progetti di documentazione fotografica e cultura del territorio.\n\n\n\n\n\nErika Cresti\n\n Consigliere |  e-mail (erika.cresti at witnessjournal dot com) \n\nPratese di nascita, ma fiorentina d’adozione. Appassionata di fotografia e curiosa di natura, cerco di approfondire questo interesse mediante la partecipazione a corsi, workshop di street photography e reportage e con l’immancabile, quanto essenziale, “scrittura con la luce”! Affascinata dal mondo di WJ, cerco di dare il mio contributo in questa nuova e bella avventura associativa con la voglia di crescere e imparare a raccontare storie attraverso le immagini.\n\n\n\n\n\nStefano Pontiggia\n\n Consigliere |  e-mail (stefano.pontiggia at witnessjournal dot com) |  @stpontiggia \n\nNato e cresciuto in Brianza, sono un antropologo con una passione di lunga data per la fotografia. Ho sperimentato la camera scura in vari formati, seguito percorsi di formazione ed esposto un piccolo lavoro all’IMP Festival di Padova nel 2024. Considero la fotografia uno strumento per condurre ricerca e conoscere i miei posti di vista e cerco di unirla alla scrittura per un racconto più profondo della realtà.\n\n\n\n\n\nSarah Taranto\n\n Consigliere |  e-mail (sarah.taranto at witnessjournal dot com) |  @sarah.taranto"
   },
   {
     "objectID": "territori.html",
@@ -110,5 +82,33 @@
     "title": " Strumenti",
     "section": "",
     "text": "I soci di Witness Journal APS hanno accesso a diversi strumenti e risorse per supportare le loro attività. Di seguito sono elencati gli strumenti principali e le modalità per accedervi.\n\nGoogle Workspace\n\n\n Team di supporto: supporto at witnessjournal dot com\n\n Instagram:  @witnessjournal\n\nI soci di Witness Journal APS hanno diritto ad un account Google Workspace con le seguenti caratteristiche:\n\nemail nome.cognome at witnessjournal dot com\nspazio di archiviazione\naccesso a Google Drive, Docs, Sheets, Calendar, Meet e altri servizi\naccesso a Google Gemini e NotebookML\n\nPer ottenere l’accesso, contattate il vostro referente territoriale o il team di supporto.\n\n\nSlack\nI soci di Witness Journal APS hanno diritto ad un account Slack per comunicare e collaborare con gli altri soci. Per ottenere un invito all’account Slack, contattate il vostro referente territoriale o il team di supporto per ottenere un link di invito, dopodiché create un nuovo account utilizzando il vostro indirizzo email @witnessjournal.com.\n\n\nCanva\nI soci di Witness Journal APS hanno diritto ad un account Canva Pro per creare grafiche e contenuti visivi. Per ottenere l’accesso, create un nuovo account Canva utilizzando il vostro indirizzo email @witnessjournal.com.\n\n\nAffinity\nUna volta creato l’account Canva Pro, potete scaricare la suite Affinity (Designer, Photo e Publisher) per creare grafiche, foto e documenti, collegando il vostro account Canva Pro. Per ulteriori informazioni, contattate il vostro referente territoriale o il team di supporto."
+  },
+  {
+    "objectID": "storico.html",
+    "href": "storico.html",
+    "title": " Storico",
+    "section": "",
+    "text": "I dati qui riportati sono stati estratti il 2026-12-12\nI dati classificati per settimane di calendario\nIl libro soci attualmente contiene 337 elementi"
+  },
+  {
+    "objectID": "storico.html#sorgente-dati",
+    "href": "storico.html#sorgente-dati",
+    "title": " Storico",
+    "section": "",
+    "text": "I dati qui riportati sono stati estratti il 2026-12-12\nI dati classificati per settimane di calendario\nIl libro soci attualmente contiene 337 elementi"
+  },
+  {
+    "objectID": "storico.html#crescita-storica-dei-soci",
+    "href": "storico.html#crescita-storica-dei-soci",
+    "title": " Storico",
+    "section": "Crescita storica dei soci",
+    "text": "Crescita storica dei soci\nQuesto grafico riporta la crescita storica dei soci afferenti complessivi e afferenti ai gruppi territoriali più numerosi (con più di sei soci).\n\n\n\n\n\n\n\n\n\nPer quanto riguarda la crescita effettiva, cioè depurata dei soci non che non hanno ancora rinnovato la quota associativa, il grafico è il seguente:"
+  },
+  {
+    "objectID": "territori/Trento.html",
+    "href": "territori/Trento.html",
+    "title": " Il Gruppo WJ di Trento",
+    "section": "",
+    "text": "Giornata contro la transfobia (M. Morelli)\n\n\n\n\n\n\n\nCarnevale Egettsman (A. La Gumina)\n\n\n\n\n\n\n\n8 Marzo: Sciopero transfemminista (P. Bosetti)\n\n\n\n\n\n\n\nVita in Malga (G. Pantò)\n\n\n\n\n\n\n Informazioni\nIl Gruppo WJ di Trento si è formato nella primavera del 2021. Il gruppo si riunisce ogni secondo mercoledì del mese per coordinare le attività.\nI membri del gruppo sono attivi in:\n\nformazione: organizzazione di corsi e serate a tema\nprogetti collettivi: organizzano e seguono progetti di documentazione fotografica di temi legati al territorio trentino. Questi progetti terminano generalmente con una mostra fotografica (vedi il sito per dettagli).\n\n\n\n Membri attivi\nIl gruppo è composto da 29 socie e soci, di cui 13 donne e 16 uomini. L’età media è di 41 anni.\n\n\n Contatti\n\nReferente: Paolo Bosetti (email (paolo.bosetti at witnessjournal dot com))\nSito web: wjtrento.smugmug.com\nInstagram: @wjtrento"
   }
 ]

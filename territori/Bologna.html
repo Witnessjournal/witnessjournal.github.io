@@ -27,6 +27,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -50,9 +85,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f3c7c01821fea5a99344bfbe39eeb0d0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f3c7c01821fea5a99344bfbe39eeb0d0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-f3c7c01821fea5a99344bfbe39eeb0d0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-588f0255c89c977df7d9c507a9e2a3d8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-588f0255c89c977df7d9c507a9e2a3d8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-588f0255c89c977df7d9c507a9e2a3d8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/bootstrap-icons-1.11.1/all.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
@@ -180,7 +215,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Data di modifica</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">6 novembre 2026</p>
+      <p class="date-modified">12 dicembre 2026</p>
     </div>
   </div>
     
@@ -191,6 +226,97 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>soci <span class="ot">&lt;-</span> <span class="fu">wj_data</span>(<span class="fu">wj_tokens</span>(<span class="st">"../winddoc_tokens.R"</span>)) <span class="sc">%&gt;%</span> <span class="fu">wj_soci</span>(<span class="at">province_file =</span> <span class="st">"../data/province.txt"</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(provincia <span class="sc">==</span> params[<span class="st">"provincia"</span>] <span class="sc">&amp;</span> <span class="sc">!</span>deve_rinnovare)</span></code></pre></div><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Rows: 110 Columns: 3
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: "\t"
+chr (3): SIGLA, PROVINCIA, REGIONE
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Page: 1/34 - 10 associates
+
+Page: 2/34 - 10 associates
+
+Page: 3/34 - 10 associates
+
+Page: 4/34 - 10 associates
+
+Page: 5/34 - 10 associates
+
+Page: 6/34 - 10 associates
+
+Page: 7/34 - 10 associates
+
+Page: 8/34 - 10 associates
+
+Page: 9/34 - 10 associates
+
+Page: 10/34 - 10 associates
+
+Page: 11/34 - 10 associates
+
+Page: 12/34 - 10 associates
+
+Page: 13/34 - 10 associates
+
+Page: 14/34 - 10 associates
+
+Page: 15/34 - 10 associates
+
+Page: 16/34 - 10 associates
+
+Page: 17/34 - 10 associates
+
+Page: 18/34 - 10 associates
+
+Page: 19/34 - 10 associates
+
+Page: 20/34 - 10 associates
+
+Page: 21/34 - 10 associates
+
+Page: 22/34 - 10 associates
+
+Page: 23/34 - 10 associates
+
+Page: 24/34 - 10 associates
+
+Page: 25/34 - 10 associates
+
+Page: 26/34 - 10 associates
+
+Page: 27/34 - 10 associates
+
+Page: 28/34 - 10 associates
+
+Page: 29/34 - 10 associates
+
+Page: 30/34 - 10 associates
+
+Page: 31/34 - 10 associates
+
+Page: 32/34 - 10 associates
+
+Page: 33/34 - 10 associates
+
+Page: 34/34 - 7 associates</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> soci <span class="sc">%&gt;%</span> </span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(<span class="at">Provincia =</span> provincia, genere) <span class="sc">%&gt;%</span> </span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">Numero =</span> <span class="fu">n</span>(),</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">.groups =</span> <span class="st">"keep"</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span> </span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>() <span class="sc">%&gt;%</span> </span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span>Provincia) <span class="sc">%&gt;%</span> </span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pull</span>(Numero, <span class="at">name=</span>genere)</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>NT <span class="ot">&lt;-</span> <span class="fu">sum</span>(N)</span></code></pre></div><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
 <div class="quarto-layout-panel" data-layout-ncol="4">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
@@ -245,7 +371,7 @@ Nota
 </section>
 <section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2062692070656f706c65203e7d7d-membri-attivi" class="level1">
 <h1><i class="bi-people " style="" role="img" aria-hidden="true"></i> Membri attivi</h1>
-<p>Il gruppo è composto da <strong>48 socie e soci</strong>, di cui 26 donne e 22 uomini. L’età media è di 56 anni.</p>
+<p>Il gruppo è composto da <strong>61 socie e soci</strong>, di cui 35 donne e 26 uomini. L’età media è di 54 anni.</p>
 </section>
 <section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20626920656e76656c6f7065203e7d7d-contatti" class="level1">
 <h1><i class="bi-envelope " style="" role="img" aria-hidden="true"></i> Contatti</h1>
